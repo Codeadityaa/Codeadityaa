@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Aditya</h1>
-<h3 align="center">Front-End Web Developer | SEO Content Writer | Java & Python Programmer</h3>
+<h3 align="center">Full-stack Web Developer | SEO Content Writer | html|css|js|reactjs|expressjs|nodejs|mongoDB</h3>
 
 🎓 * B.Tech (Computer Science) graduate**  
 📈 Scored 92 percentile in JEE Mains  
